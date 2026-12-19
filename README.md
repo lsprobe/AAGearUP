@@ -31,6 +31,8 @@ Open YouTube, Stremio, news or any website you like, keep your favorite sites on
 No new subscriptions, no complicated setup: install it once, sign in with your own accounts, and your car screen is ready.
 
 - 🚘 **YouTube in the Virtual Cockpit** — for VW Group cars with a Virtual Cockpit modified with [MIB Cluster Map](https://github.com/MacsInSpace/mib-cluster-map): the video plays on the instrument cluster, the car screen stays free to pick the next one.
+- 📺 **Live TV** — your own channels from your IPTV provider (M3U or Xtream), with a TV guide, favorites and catch-up.
+- 🎛️ **Knob control** — for car screens without touch: tilt the knob to move between links and videos, press to open.
 - 📻 **Radio** — live stations from every country, your country picked automatically, favorites on the steering-wheel buttons.
 - 🌐 **A full browser in the car** — any website, with the Android Auto keyboard or voice search.
 - ⭐ **Your own home screen** — favorite sites with icons, recent pages and *Continue* right where you left off. YouTube and radio keep playing while you are on it.
@@ -59,8 +61,10 @@ No new subscriptions, no complicated setup: install it once, sign in with your o
 |---|---|
 | **Browse** | YouTube, Stremio and any website in a full browser, with back, reload and scroll buttons sized for a car screen. |
 | **Radio** | Live stations from every country via [Radio Browser](https://www.radio-browser.info). Your country is picked automatically; search by name or genre, star favorites and switch them with the steering-wheel buttons. |
+| **Live TV** | Your own channels from your IPTV provider: paste the M3U link or Xtream details in the phone app, or pick an M3U file. Search, groups, favorites, a TV guide and catch-up if your provider offers it. Tap once for the channel bar; the steering-wheel buttons switch channels. |
+| **Knob control** | For cars controlled with a knob instead of touch. Turn on *Car screen without touch* in the phone app, select ✥ on the car screen, tilt the knob to move and press to open. |
 | **Pick up where you left off** | *Continue* returns to your last site and video position, even after the car was switched off. |
-| **YouTube, adapted** | Wider layout with more videos per row, compact bottom bar, automatic *Skip ad* when it appears. On wide, low screens the video plays on the left with the next videos on the right; ⛶ switches between the list, fill screen and whole frame. |
+| **YouTube, adapted** | Wider layout with more videos per row, compact bottom bar, tap the video for its title and controls, automatic *Skip ad* when it appears. On wide, low screens the video plays on the left with the next videos on the right; ⛶ switches between the list, fill screen and whole frame. |
 | **Home keeps playing** | 🏠 opens the home screen on top of the page: YouTube or radio keeps playing, *Now playing* takes you back to the same spot. |
 | **Steering-wheel buttons** | Control YouTube with the buttons on your steering wheel: play/pause, previous and next video. |
 | **Playback controls** | Jump back or forward 10 seconds, previous / next track and play/pause on the car screen. |
